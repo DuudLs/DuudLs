@@ -33,7 +33,7 @@ Focused on shipping pragmatic web software, local LLM engineering workflows, and
 - **FiveM User Control Panel (UCP)** — Full-featured character management and player moderation system built on **Lua** and **SQL**.
 - **Real-Time Video-to-ASCII Renderer** — Browser-based rendering pipeline converting live video frames into ASCII graphics using **JavaScript** and **HTML5 Canvas**.
 - **Remote AI Coding Agent Prototype** — Experimental Telegram-controlled architecture for triggering and managing local LLM coding workflows remotely.
-- **Full-Stack Web Applications** — End-to-end CRUD apps, API integrations, and automated test suites built through *Full Stack Open (Parts 0–7)* and *The Odin Project*.
+- **Full-Stack Web Applications** — End-to-end CRUD apps, API integrations, and automated test suites built through *Full Stack Open (Parts 0–4)* and *The Odin Project*.
 - **Security & SDR Lab Notes** — Practical exercises in web/network security alongside RF signal capture (FM / Morse decoding).
 
 *Source code and technical documentation are linked in the pinned repositories below.*
