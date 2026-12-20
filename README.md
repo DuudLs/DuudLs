@@ -42,4 +42,4 @@ Focused on shipping pragmatic web software, local LLM engineering workflows, and
 
 ### Off-Screen
 
-MMA · FPV Drones (Analog / ELRS) · Estonian (Native) / English (Cambridge C1)
+MMA · GYM · FPV Drones (Analog / ELRS) · Estonian (Native) / English (Cambridge C1)
