@@ -23,7 +23,7 @@ Focused on shipping pragmatic web software, local LLM engineering workflows, and
 | **Languages** | TypeScript, JavaScript, Python, Lua, SQL, HTML/CSS |
 | **Web & Backend** | React, Node.js, Express, REST APIs, Automated Testing |
 | **AI & Local LLMs** | T3 Code, Ollama, Bionic, Qwen / Gemma models, Windsurf, Aider, Devin |
-| **Security & RF** | TryHackMe, Hack The Box |
+| **Security & RF** | Wireshark |
 | **Systems & Infra** | Linux / WSL2, Git, macOS, Windows, Homelab / NAS |
 
 ---
